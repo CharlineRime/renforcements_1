@@ -1,0 +1,212 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+}
+body {
+  margin-bottom: 300px;
+}
+img,
+video {
+  display: block;
+}
+
+.row + .row {
+  margin-top: 16px;
+}
+
+.row > .col,
+.row > [class^="col-"] {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  background-color: rgba(154, 154, 154, 0.15);
+  border: 1px solid rgba(154, 154, 154, 0.15);
+}
+
+@import "bootstrap/scss/bootstrap-grid";
+
+h1 {
+  padding-top: 400px;
+  padding-bottom: 200px;
+}
+
+// Bootstrap grid//
+
+.box-1 {
+  background-color: palevioletred;
+  font-family: Rubik Beastly;
+  font-size: 50px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box-2 {
+  background-color: rgb(200, 255, 200);
+  font-family: Rubik Beastly;
+  font-size: 50px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box-3 {
+  background-color: rgb(188, 237, 255);
+  font-family: Rubik Beastly;
+  font-size: 50px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box-flex {
+  background-color: palevioletred;
+  font-family: Rubik Beastly;
+  font-size: 50px;
+  height: 200px;
+  width: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid black;
+}
+
+// Flexbox//
+
+.flexbox-1 {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+  width: 100%;
+  height: 750px;
+  border: 1px solid black;
+}
+.flexbox-2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  margin-top: 50px;
+  width: 100%;
+  height: 750px;
+  border: 1px solid black;
+}
+
+.flexbox-3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+
+  margin-top: 50px;
+  width: 100%;
+  height: 750px;
+  border: 1px solid black;
+}
+
+.flexbox-4 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 30px;
+
+  margin-top: 50px;
+  width: 100%;
+  height: 750px;
+  border: 1px solid black;
+}
+
+.flexbox-5 {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+
+  margin-top: 50px;
+  width: 100%;
+  height: 750px;
+  border: 1px solid black;
+}
+
+.ex-5-1 {
+  flex-grow: 1;
+}
+.ex-5-2 {
+  flex-grow: 2;
+}
+
+// Positions CSS//
+
+.container-positions {
+  width: 1000px;
+  margin: auto;
+  border: 1px solid black;
+}
+
+.box-lg {
+  background-color: rgba(255, 217, 0, 0.273);
+  font-family: Rubik Beastly;
+  font-size: 50px;
+  height: 200px;
+  width: 480px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid black;
+}
+
+.positions-box-1 {
+  position: relative;
+}
+
+.box-sm {
+  background-color: rgba(255, 0, 140, 0.342);
+  font-family: Rubik Beastly;
+  font-size: 50px;
+  height: 100px;
+  width: 100px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid black;
+
+  position: absolute;
+  top: 20;
+  right: 20;
+}
+
+.positions-box-2 {
+  position: relative;
+}
+
+.box-md {
+  background-color: rgba(255, 0, 140, 0.342);
+  font-family: Rubik Beastly;
+  font-size: 50px;
+  height: 100px;
+  width: 200px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid black;
+
+  position: absolute;
+  bottom: 20;
+  left: 20;
+}
+
+.third-box {
+  position: relative;
+  top: -55px;
+  left: 24px;
+}
