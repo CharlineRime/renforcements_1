@@ -145,9 +145,10 @@ h1 {
 // Positions CSS//
 
 .container-positions {
-  width: 1000px;
+  width: 800px;
   margin: auto;
   border: 1px solid black;
+  position: relative;
 }
 
 .box-lg {
@@ -181,11 +182,13 @@ h1 {
 
   position: absolute;
   top: 20;
-  right: 20;
+  left: 300;
 }
 
 .positions-box-2 {
   position: relative;
+  bottom: 20;
+  left: 20;
 }
 
 .box-md {
@@ -201,12 +204,24 @@ h1 {
   border: 1px solid black;
 
   position: absolute;
-  bottom: 20;
-  left: 20;
+  bottom: 10;
+  left: 10;
 }
 
-.third-box {
-  position: relative;
-  top: -55px;
-  left: 24px;
+.sixth-box {
+  background-color: rgba(195, 219, 255, 0.342);
+  font-family: Rubik Beastly;
+  font-size: 50px;
+  height: 100px;
+  width: 100px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid black;
+  border-radius: 60;
+
+  position: absolute;
+  bottom: -55px;
+  left: -40px;
 }
